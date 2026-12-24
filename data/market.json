@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-23T11:58:51.617Z",
+  "generatedAt": "2026-12-24T04:51:55.076Z",
   "source": "네이버 금융",
   "exchange": {
     "symbol": "USD/KRW",
-    "price": 1339.4,
+    "price": 1335.4,
     "previousClose": 1338.5,
-    "change": 0.9,
-    "percent": 0.07,
+    "change": -3.1,
+    "percent": -0.23,
     "source": "네이버 금융",
-    "updatedAt": "2026-12-23T20:56:34+09:00"
+    "updatedAt": "2026-12-24T13:48:52+09:00"
   },
   "fearGreed": {
-    "score": 44.0285714285714,
-    "rating": "fear",
+    "score": 48.7428571428571,
+    "rating": "neutral",
     "previousClose": 44.1142857142857,
     "previousWeek": 28.2,
     "previousMonth": 14.8805860805861,
     "previousYear": 58.57142857142857,
     "source": "CNN",
-    "updatedAt": "2026-12-23T11:40:01+00:00"
+    "updatedAt": "2026-12-23T23:59:41+00:00"
   },
   "instruments": [
     {
@@ -27,20 +27,11 @@
       "name": "코스피",
       "market": "KOSPI",
       "type": "index",
-      "price": 5223.44,
-      "previousClose": 5173.41,
-      "change": 50.029999999999745,
-      "percent": 0.9670604108315356,
+      "price": 5243.01,
+      "previousClose": 5223.44,
+      "change": 19.57000000000062,
+      "percent": 0.3746573139540345,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 5385.94,
-          "high": 5458.84,
-          "low": 5293.05,
-          "close": 5342.73,
-          "volume": 244834,
-          "foreignRatio": 0
-        },
         {
           "date": "2026-11-13",
           "open": 5452.41,
@@ -301,10 +292,19 @@
           "close": 5223.44,
           "volume": 207095,
           "foreignRatio": 0
+        },
+        {
+          "date": "2026-12-24",
+          "open": 5293.32,
+          "high": 5297.6,
+          "low": 5236.93,
+          "close": 5243.01,
+          "volume": 117571,
+          "foreignRatio": 0
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "KOSDAQ",
@@ -312,20 +312,11 @@
       "name": "코스닥",
       "market": "KOSDAQ",
       "type": "index",
-      "price": 740.53,
-      "previousClose": 744.27,
-      "change": -3.740000000000009,
-      "percent": -0.5025058110631907,
+      "price": 735.29,
+      "previousClose": 740.53,
+      "change": -5.240000000000009,
+      "percent": -0.7076013125734284,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 703.22,
-          "high": 711.86,
-          "low": 687.4,
-          "close": 696.53,
-          "volume": 465951,
-          "foreignRatio": 0
-        },
         {
           "date": "2026-11-13",
           "open": 705.96,
@@ -586,10 +577,19 @@
           "close": 740.53,
           "volume": 544374,
           "foreignRatio": 0
+        },
+        {
+          "date": "2026-12-24",
+          "open": 746.56,
+          "high": 748.84,
+          "low": 734.8,
+          "close": 735.29,
+          "volume": 406665,
+          "foreignRatio": 0
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "005930",
@@ -597,24 +597,15 @@
       "name": "삼성전자",
       "market": "KOSPI",
       "type": "equity",
-      "price": 182300,
-      "previousClose": 178900,
-      "change": 3400,
-      "percent": 1.9,
-      "high": 185700,
-      "low": 179100,
-      "volume": 15976180,
-      "amount": 2903439,
+      "price": 183400,
+      "previousClose": 180800,
+      "change": 2600,
+      "percent": 1.44,
+      "high": 184400,
+      "low": 181600,
+      "volume": 6928948,
+      "amount": 1269137,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 208500,
-          "high": 214000,
-          "low": 206000,
-          "close": 206500,
-          "volume": 19721557,
-          "foreignRatio": 46.07
-        },
         {
           "date": "2026-11-13",
           "open": 214000,
@@ -873,12 +864,21 @@
           "high": 185700,
           "low": 179100,
           "close": 182300,
-          "volume": 15976180,
-          "foreignRatio": 45.53
+          "volume": 16117509,
+          "foreignRatio": 45.56
+        },
+        {
+          "date": "2026-12-24",
+          "open": 184100,
+          "high": 184400,
+          "low": 181600,
+          "close": 183400,
+          "volume": 6928948,
+          "foreignRatio": 45.56
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "000660",
@@ -886,24 +886,15 @@
       "name": "SK하이닉스",
       "market": "KOSPI",
       "type": "equity",
-      "price": 1187000,
-      "previousClose": 1182000,
-      "change": 5000,
-      "percent": 0.42,
-      "high": 1215000,
-      "low": 1172000,
-      "volume": 1680083,
-      "amount": 1995200,
+      "price": 1175000,
+      "previousClose": 1177000,
+      "change": -2000,
+      "percent": -0.17,
+      "high": 1208000,
+      "low": 1171000,
+      "volume": 1151178,
+      "amount": 1362755,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 1280000,
-          "high": 1310000,
-          "low": 1240000,
-          "close": 1241000,
-          "volume": 4238276,
-          "foreignRatio": 47.94
-        },
         {
           "date": "2026-11-13",
           "open": 1292000,
@@ -1162,12 +1153,21 @@
           "high": 1215000,
           "low": 1172000,
           "close": 1187000,
-          "volume": 1680083,
-          "foreignRatio": 49.02
+          "volume": 1687026,
+          "foreignRatio": 49.04
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1201000,
+          "high": 1208000,
+          "low": 1171000,
+          "close": 1175000,
+          "volume": 1151178,
+          "foreignRatio": 49.04
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "087010",
@@ -1175,24 +1175,15 @@
       "name": "펩트론",
       "market": "KOSDAQ",
       "type": "equity",
-      "price": 101100,
-      "previousClose": 102500,
-      "change": -1400,
-      "percent": -1.37,
-      "high": 103900,
-      "low": 95700,
-      "volume": 231457,
-      "amount": 23047005,
+      "price": 104900,
+      "previousClose": 100200,
+      "change": 4700,
+      "percent": 4.69,
+      "high": 108900,
+      "low": 101200,
+      "volume": 193152,
+      "amount": 20464060,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 99000,
-          "high": 99200,
-          "low": 94100,
-          "close": 96000,
-          "volume": 117938,
-          "foreignRatio": 5.63
-        },
         {
           "date": "2026-11-13",
           "open": 98000,
@@ -1452,11 +1443,20 @@
           "low": 95700,
           "close": 101100,
           "volume": 231457,
-          "foreignRatio": 6.54
+          "foreignRatio": 6.4
+        },
+        {
+          "date": "2026-12-24",
+          "open": 102200,
+          "high": 108900,
+          "low": 101200,
+          "close": 104900,
+          "volume": 193152,
+          "foreignRatio": 6.4
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "469150",
@@ -1464,24 +1464,15 @@
       "name": "ACE AI반도체TOP3Plus",
       "market": "ETF",
       "type": "etf",
-      "price": 41235,
+      "price": 41180,
       "previousClose": 41235,
-      "change": 0,
-      "percent": 0,
-      "high": 42520,
-      "low": 41000,
-      "volume": 588385,
-      "amount": 24346,
+      "change": -55,
+      "percent": -0.13,
+      "high": 42315,
+      "low": 41165,
+      "volume": 144005,
+      "amount": 5974,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 45555,
-          "high": 46595,
-          "low": 44650,
-          "close": 45355,
-          "volume": 356387,
-          "foreignRatio": 1.28
-        },
         {
           "date": "2026-11-13",
           "open": 46435,
@@ -1741,11 +1732,20 @@
           "low": 41000,
           "close": 41235,
           "volume": 588385,
-          "foreignRatio": 1.45
+          "foreignRatio": 1.33
+        },
+        {
+          "date": "2026-12-24",
+          "open": 41970,
+          "high": 42315,
+          "low": 41165,
+          "close": 41180,
+          "volume": 144005,
+          "foreignRatio": 1.33
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "0162Z0",
@@ -1753,24 +1753,15 @@
       "name": "RISE 삼성전자SK하이닉스채권혼합50",
       "market": "ETF",
       "type": "etf",
-      "price": 11425,
-      "previousClose": 11370,
-      "change": 55,
-      "percent": 0.48,
-      "high": 11580,
-      "low": 11375,
-      "volume": 4352313,
-      "amount": 49880,
+      "price": 11450,
+      "previousClose": 11425,
+      "change": 25,
+      "percent": 0.22,
+      "high": 11540,
+      "low": 11410,
+      "volume": 3559690,
+      "amount": 40822,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 11860,
-          "high": 12070,
-          "low": 11800,
-          "close": 11820,
-          "volume": 6684583,
-          "foreignRatio": 0.1
-        },
         {
           "date": "2026-11-13",
           "open": 12010,
@@ -2029,12 +2020,21 @@
           "high": 11580,
           "low": 11375,
           "close": 11425,
-          "volume": 4352313,
-          "foreignRatio": 0.12
+          "volume": 4352727,
+          "foreignRatio": 0.1
+        },
+        {
+          "date": "2026-12-24",
+          "open": 11515,
+          "high": 11540,
+          "low": 11410,
+          "close": 11450,
+          "volume": 3559690,
+          "foreignRatio": 0.1
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "symbol": "229200",
@@ -2042,24 +2042,15 @@
       "name": "KODEX 코스닥150",
       "market": "ETF",
       "type": "etf",
-      "price": 11755,
-      "previousClose": 11865,
-      "change": -110,
-      "percent": -0.93,
-      "high": 12010,
-      "low": 11675,
-      "volume": 37702953,
-      "amount": 445783,
+      "price": 11665,
+      "previousClose": 11755,
+      "change": -90,
+      "percent": -0.77,
+      "high": 11955,
+      "low": 11645,
+      "volume": 16438788,
+      "amount": 193408,
       "chart": [
-        {
-          "date": "2026-11-12",
-          "open": 11520,
-          "high": 11710,
-          "low": 11225,
-          "close": 11420,
-          "volume": 58681724,
-          "foreignRatio": 0.48
-        },
         {
           "date": "2026-11-13",
           "open": 11630,
@@ -2318,12 +2309,21 @@
           "high": 12010,
           "low": 11675,
           "close": 11755,
-          "volume": 37702953,
-          "foreignRatio": 0.92
+          "volume": 39730971,
+          "foreignRatio": 1.22
+        },
+        {
+          "date": "2026-12-24",
+          "open": 11905,
+          "high": 11955,
+          "low": 11645,
+          "close": 11665,
+          "volume": 16438788,
+          "foreignRatio": 1.22
         }
       ],
       "source": "네이버 금융",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     }
   ]
 }
