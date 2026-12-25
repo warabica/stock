@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T04:38:08.732Z",
+  "generatedAt": "2026-12-25T11:48:35.709Z",
   "source": "네이버 금융",
   "exchange": {
     "symbol": "USD/KRW",
-    "price": 1334.7,
+    "price": 1337,
     "previousClose": 1338.5,
-    "change": -3.8,
-    "percent": -0.28,
+    "change": -1.5,
+    "percent": -0.11,
     "source": "네이버 금융",
-    "updatedAt": "2026-12-25T12:59:30+09:00"
+    "updatedAt": "2026-12-25T18:58:23+09:00"
   },
   "fearGreed": {
     "score": 54.2857142857143,
