@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-24T12:06:24.553Z",
+  "generatedAt": "2026-12-25T04:38:08.732Z",
   "source": "네이버 금융",
   "exchange": {
     "symbol": "USD/KRW",
-    "price": 1334.9,
+    "price": 1334.7,
     "previousClose": 1338.5,
-    "change": -3.6,
-    "percent": -0.27,
+    "change": -3.8,
+    "percent": -0.28,
     "source": "네이버 금융",
-    "updatedAt": "2026-12-24T21:05:13+09:00"
+    "updatedAt": "2026-12-25T12:59:30+09:00"
   },
   "fearGreed": {
-    "score": 48.6857142857143,
+    "score": 54.2857142857143,
     "rating": "neutral",
     "previousClose": 48.7428571428571,
     "previousWeek": 37.4,
     "previousMonth": 10.9613019891501,
     "previousYear": 58,
     "source": "CNN",
-    "updatedAt": "2026-12-24T11:49:16+00:00"
+    "updatedAt": "2026-12-24T23:59:55+00:00"
   },
   "instruments": [
     {
