@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-29T05:54:27.252Z",
+  "generatedAt": "2026-12-29T14:32:09.301Z",
   "source": "네이버 금융",
   "exchange": {
     "symbol": "USD/KRW",
-    "price": 1330.2,
+    "price": 1331.1,
     "previousClose": 1340,
-    "change": -9.8,
-    "percent": -0.73,
+    "change": -8.9,
+    "percent": -0.66,
     "source": "네이버 금융",
-    "updatedAt": "2026-12-29T14:53:03+09:00"
+    "updatedAt": "2026-12-29T23:29:12+09:00"
   },
   "fearGreed": {
-    "score": 52.2,
+    "score": 53.4285714285714,
     "rating": "neutral",
     "previousClose": 52.2857142857143,
     "previousWeek": 48.8857142857143,
     "previousMonth": 29.4571428571429,
     "previousYear": 47.885714285714286,
     "source": "CNN",
-    "updatedAt": "2026-12-29T01:00:00+00:00"
+    "updatedAt": "2026-12-29T14:14:01+00:00"
   },
   "instruments": [
     {
@@ -27,10 +27,10 @@
       "name": "코스피",
       "market": "KOSPI",
       "type": "index",
-      "price": 5224.48,
+      "price": 5238.44,
       "previousClose": 5139.09,
-      "change": 85.38999999999942,
-      "percent": 1.6615782171551658,
+      "change": 99.34999999999945,
+      "percent": 1.9332216404071432,
       "chart": [
         {
           "date": "2026-11-17",
@@ -298,8 +298,8 @@
           "open": 5181.18,
           "high": 5239.77,
           "low": 5172.13,
-          "close": 5224.48,
-          "volume": 161884,
+          "close": 5238.44,
+          "volume": 193554,
           "foreignRatio": 0
         }
       ],
@@ -312,10 +312,10 @@
       "name": "코스닥",
       "market": "KOSDAQ",
       "type": "index",
-      "price": 758.79,
+      "price": 761.8,
       "previousClose": 737.7,
-      "change": 21.089999999999918,
-      "percent": 2.858885725904828,
+      "change": 24.09999999999991,
+      "percent": 3.2669106682933315,
       "chart": [
         {
           "date": "2026-11-17",
@@ -581,10 +581,10 @@
         {
           "date": "2026-12-29",
           "open": 741.53,
-          "high": 760.32,
+          "high": 761.8,
           "low": 741.34,
-          "close": 758.79,
-          "volume": 461774,
+          "close": 761.8,
+          "volume": 522896,
           "foreignRatio": 0
         }
       ],
@@ -603,8 +603,8 @@
       "percent": 0.95,
       "high": 181800,
       "low": 178300,
-      "volume": 11461543,
-      "amount": 2065064,
+      "volume": 14275270,
+      "amount": 2573935,
       "chart": [
         {
           "date": "2026-11-17",
@@ -873,7 +873,7 @@
           "high": 181800,
           "low": 178300,
           "close": 180400,
-          "volume": 11461543,
+          "volume": 14275270,
           "foreignRatio": 45.54
         }
       ],
@@ -892,8 +892,8 @@
       "percent": 1.94,
       "high": 1183000,
       "low": 1151000,
-      "volume": 1791193,
-      "amount": 2087728,
+      "volume": 2160788,
+      "amount": 2515453,
       "chart": [
         {
           "date": "2026-11-17",
@@ -1162,7 +1162,7 @@
           "high": 1183000,
           "low": 1151000,
           "close": 1156000,
-          "volume": 1791193,
+          "volume": 2160788,
           "foreignRatio": 49.1
         }
       ],
@@ -1175,14 +1175,14 @@
       "name": "펩트론",
       "market": "KOSDAQ",
       "type": "equity",
-      "price": 113900,
+      "price": 113800,
       "previousClose": 96400,
-      "change": 17500,
-      "percent": 18.15,
+      "change": 17400,
+      "percent": 18.05,
       "high": 117500,
       "low": 98900,
-      "volume": 255213,
-      "amount": 27604736,
+      "volume": 288335,
+      "amount": 31364156,
       "chart": [
         {
           "date": "2026-11-17",
@@ -1450,8 +1450,8 @@
           "open": 99300,
           "high": 117500,
           "low": 98900,
-          "close": 113900,
-          "volume": 255213,
+          "close": 113800,
+          "volume": 288335,
           "foreignRatio": 6.14
         }
       ],
@@ -1464,14 +1464,14 @@
       "name": "ACE AI반도체TOP3Plus",
       "market": "ETF",
       "type": "etf",
-      "price": 41055,
+      "price": 41230,
       "previousClose": 40155,
-      "change": 900,
-      "percent": 2.24,
+      "change": 1075,
+      "percent": 2.68,
       "high": 41420,
       "low": 40670,
-      "volume": 204280,
-      "amount": 8408,
+      "volume": 209091,
+      "amount": 8606,
       "chart": [
         {
           "date": "2026-11-17",
@@ -1739,8 +1739,8 @@
           "open": 40790,
           "high": 41420,
           "low": 40670,
-          "close": 41055,
-          "volume": 204280,
+          "close": 41230,
+          "volume": 209091,
           "foreignRatio": 1.49
         }
       ],
@@ -1753,14 +1753,14 @@
       "name": "RISE 삼성전자SK하이닉스채권혼합50",
       "market": "ETF",
       "type": "etf",
-      "price": 11450,
+      "price": 11480,
       "previousClose": 11295,
-      "change": 155,
-      "percent": 1.37,
+      "change": 185,
+      "percent": 1.64,
       "high": 11530,
       "low": 11410,
-      "volume": 2973341,
-      "amount": 34091,
+      "volume": 3348287,
+      "amount": 38386,
       "chart": [
         {
           "date": "2026-11-17",
@@ -2028,8 +2028,8 @@
           "open": 11410,
           "high": 11530,
           "low": 11410,
-          "close": 11450,
-          "volume": 2972691,
+          "close": 11480,
+          "volume": 3348287,
           "foreignRatio": 0.1
         }
       ],
@@ -2042,14 +2042,14 @@
       "name": "KODEX 코스닥150",
       "market": "ETF",
       "type": "etf",
-      "price": 12185,
+      "price": 12270,
       "previousClose": 11760,
-      "change": 425,
-      "percent": 3.61,
-      "high": 12230,
+      "change": 510,
+      "percent": 4.34,
+      "high": 12270,
       "low": 11780,
-      "volume": 31280111,
-      "amount": 375299,
+      "volume": 34770926,
+      "amount": 417962,
       "chart": [
         {
           "date": "2026-11-17",
@@ -2315,10 +2315,10 @@
         {
           "date": "2026-12-29",
           "open": 11835,
-          "high": 12230,
+          "high": 12270,
           "low": 11780,
-          "close": 12185,
-          "volume": 31280111,
+          "close": 12270,
+          "volume": 34770926,
           "foreignRatio": 0.74
         }
       ],
